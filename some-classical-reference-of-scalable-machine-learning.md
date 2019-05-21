@@ -1,4 +1,4 @@
-# papers or books of distributed system
+## papers or books of distributed system
 
 Karger D, Lehman E, Leighton T, et al. Consistent hashing and random trees: Distributed caching protocols for relieving hot spots on the world wide web[C]//STOC. 1997, 97: 654-663.
 
@@ -12,13 +12,13 @@ Stoica I, Morris R, Karger D, et al. Chord: A scalable peer-to-peer lookup servi
 
 Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and routing for large-scale peer-to-peer systems[C]//IFIP/ACM International Conference on Distributed Systems Platforms and Open Distributed Processing. Springer, Berlin, Heidelberg, 2001: 329-350.
 
-# papers or books of parallel computing
+## papers or books of parallel computing
 
 并行计算-陈国良
 
-# papers or books of machine learning
+## papers or books of machine learning
 
-# papers of parameter server
+## papers of parameter server
 
 Smola A, Narayanamurthy S. An architecture for parallel topic models[J]. Proceedings of the VLDB Endowment, 2010, 3(1-2): 703-710.
 
