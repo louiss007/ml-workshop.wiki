@@ -1,5 +1,9 @@
 ## papers or books of distributed system
 
+Dean J, Ghemawat S. MapReduce: simplified data processing on large clusters[J]. Communications of the ACM, 2008, 51(1): 107-113.
+
+Vavilapalli V K, Murthy A C, Douglas C, et al. Apache hadoop yarn: Yet another resource negotiator[C]//Proceedings of the 4th annual Symposium on Cloud Computing. ACM, 2013: 5.
+
 Karger D, Lehman E, Leighton T, et al. Consistent hashing and random trees: Distributed caching protocols for relieving hot spots on the world wide web[C]//STOC. 1997, 97: 654-663.
 
 Lamport L. Paxos made simple[J]. ACM Sigact News, 2001, 32(4): 18-25.
