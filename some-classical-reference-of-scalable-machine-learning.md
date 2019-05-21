@@ -5,6 +5,7 @@ papers or books of parallel computing
 papers or books of machine learning
 
 papers of parameter server
+Smola A, Narayanamurthy S. An architecture for parallel topic models[J]. Proceedings of the VLDB Endowment, 2010, 3(1-2): 703-710.
 
 
 
