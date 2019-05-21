@@ -18,6 +18,18 @@ Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and rou
 
 ## papers or books of machine learning
 
+Wide & Deep
+
+DeepFM
+
+NFM
+
+DCN
+
+xDeepFM
+
+DRL
+
 ## papers of parameter server
 
 Smola A, Narayanamurthy S. An architecture for parallel topic models[J]. Proceedings of the VLDB Endowment, 2010, 3(1-2): 703-710.
@@ -50,7 +62,13 @@ Chen J, Pan X, Monga R, et al. Revisiting distributed synchronous SGD[J]. arXiv 
 
 Zheng S, Meng Q, Wang T, et al. Asynchronous stochastic gradient descent with delay compensation[C]//Proceedings of the 34th International Conference on Machine Learning-Volume 70. JMLR. org, 2017: 4120-4129.
 
+Le Q V, Ranzato M A, Monga R, et al. Building high-level features using large scale unsupervised learning[J]. arXiv preprint arXiv:1112.6209, 2011.
 
+Chilimbi T, Suzue Y, Apacible J, et al. Project adam: Building an efficient and scalable deep learning training system[C]//11th {USENIX} Symposium on Operating Systems Design and Implementation ({OSDI} 14). 2014: 571-582.
+
+Jiang J, Yu L, Jiang J, et al. Angel: a new large-scale machine learning system[J]. National Science Review, 2017, 5(2): 216-236.
+
+Zhou J, Li X, Zhao P, et al. Kunpeng: Parameter server based distributed learning systems and its applications in alibaba and ant financial[C]//Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. ACM, 2017: 1693-1702.
 
 
 
