@@ -10,7 +10,7 @@ Smola A, Narayanamurthy S. An architecture for parallel topic models[J]. Proceed
 
 Zinkevich M, Weimer M, Li L, et al. Parallelized stochastic gradient descent[C]//Advances in neural information processing systems. 2010: 2595-2603.
 
-
+Agarwal A, Duchi J C. Distributed delayed stochastic optimization[C]//Advances in Neural Information Processing Systems. 2011: 873-881.
 
 
 
