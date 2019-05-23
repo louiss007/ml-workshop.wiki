@@ -1,5 +1,7 @@
 ## papers or books of distributed system
 
+[Distributed systems for fun and profit](http://book.mixu.net/distsys/)
+
 Dean J, Ghemawat S. MapReduce: simplified data processing on large clusters[J]. Communications of the ACM, 2008, 51(1): 107-113.
 
 Vavilapalli V K, Murthy A C, Douglas C, et al. Apache hadoop yarn: Yet another resource negotiator[C]//Proceedings of the 4th annual Symposium on Cloud Computing. ACM, 2013: 5.
