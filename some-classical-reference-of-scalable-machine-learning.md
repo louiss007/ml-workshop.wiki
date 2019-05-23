@@ -36,6 +36,8 @@ xDeepFM
 
 DRL
 
+Proximal Algorithms
+
 ## papers of parameter server
 
 Smola A, Narayanamurthy S. An architecture for parallel topic models[J]. Proceedings of the VLDB Endowment, 2010, 3(1-2): 703-710.
@@ -75,6 +77,5 @@ Chilimbi T, Suzue Y, Apacible J, et al. Project adam: Building an efficient and 
 Jiang J, Yu L, Jiang J, et al. Angel: a new large-scale machine learning system[J]. National Science Review, 2017, 5(2): 216-236.
 
 Zhou J, Li X, Zhao P, et al. Kunpeng: Parameter server based distributed learning systems and its applications in alibaba and ant financial[C]//Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. ACM, 2017: 1693-1702.
-
 
 
