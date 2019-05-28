@@ -26,6 +26,8 @@ Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and rou
 
 ## papers or books of machine learning
 
+分布式机器学习-刘铁岩
+
 Wide & Deep
 
 DeepFM
