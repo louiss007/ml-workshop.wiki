@@ -24,6 +24,8 @@ Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and rou
 
 并行计算-陈国良
 
+分布式原理介绍-刘杰
+
 ## papers or books of machine learning
 
 分布式机器学习-刘铁岩
