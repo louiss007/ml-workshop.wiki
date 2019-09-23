@@ -60,5 +60,8 @@ libfm
 libffm
 
 ## Experiment Platform
+Online Experimentation at Microsoft
+
+Overlapping Experiment Infrastructure:More, Better, Faster Experimentation
 
 ## Evaluation Metric
