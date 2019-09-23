@@ -65,3 +65,8 @@ Online Experimentation at Microsoft
 Overlapping Experiment Infrastructure:More, Better, Faster Experimentation
 
 ## Evaluation Metric
+Predictive Model Performance: Offline and Online Evaluations
+
+A Comparative Analysis of Offline and Online Evaluations and Discussion of Research Paper Recommender System Evaluation
+
+## Online Join for Generating Realtime Train Sample
