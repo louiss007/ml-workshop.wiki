@@ -15,6 +15,8 @@ LR and GBDT
 
 FM
 
+HIFM
+
 FFM
 
 ### Current Deep Learning
@@ -56,3 +58,7 @@ lightgbm
 libfm
 
 libffm
+
+## Experiment Platform
+
+## Evaluation Metric
