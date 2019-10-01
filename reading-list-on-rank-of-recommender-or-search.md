@@ -54,7 +54,7 @@ FTRL
 ## Engineering Tools
 liblinear
 
-OWLQN
+OWL-QN
 
 xgboost
 
