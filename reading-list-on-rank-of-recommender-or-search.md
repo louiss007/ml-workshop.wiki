@@ -14,6 +14,8 @@ GBDT(xgboost)
 
 GBDT(lightgbm)
 
+Using Boosted Trees for Click-Through Rate Prediction for Sponsored Search
+
 LR&GBDT-Practical Lessons from Predicting Clicks on Ads at Facebook
 
 Factorization Machines
@@ -22,9 +24,11 @@ Factorization Machines with libFM
 
 HIFM-Predicting Response in Mobile Advertising with Hierarchical Importance-Aware Factorization Machine
 
-FFM
+FFM-Field-aware Factorization Machines for CTR Prediction
 
 ### Current Deep Learning
+Using Neural Network for Click Prediction of Sponsored Search
+
 FNN
 
 Wide && Deep
