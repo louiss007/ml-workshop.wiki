@@ -1,10 +1,10 @@
-## Rank Algorithms
+# Rank Algorithms
 
-### Traditional Machine Learning
-#### Logistic Regression
-* Predicting Clicks:Estimating the Click-Through Rate for New Ads
-* Scalable Training of L1-Regularized Log-Linear Models
-* Ad click prediction: a view from the trenches
+## Traditional Machine Learning
+* Logistic Regression
+** Predicting Clicks:Estimating the Click-Through Rate for New Ads
+** Scalable Training of L1-Regularized Log-Linear Models
+** Ad click prediction: a view from the trenches
 
 #### Gradient Boost Decision Tree
 * xgboost
