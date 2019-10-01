@@ -1,14 +1,10 @@
 ## Rank Algorithms
 
 ### Traditional Machine Learning
-LR(classical)
-Predicting Clicks:Estimating the Click-Through Rate for New Ads
-
-LR(owlqn)
-Scalable Training of L1-Regularized Log-Linear Models
-
-LR(ftrl)
-Ad click prediction: a view from the trenches
+#### Logistic Regression
+1. Predicting Clicks:Estimating the Click-Through Rate for New Ads
+2. Scalable Training of L1-Regularized Log-Linear Models
+3. Ad click prediction: a view from the trenches
 
 GBDT(xgboost)
 
