@@ -14,11 +14,13 @@ GBDT(xgboost)
 
 GBDT(lightgbm)
 
-LR and GBDT
+LR&GBDT-Practical Lessons from Predicting Clicks on Ads at Facebook
 
-FM
+Factorization Machines
 
-HIFM
+Factorization Machines with libFM
+
+HIFM-Predicting Response in Mobile Advertising with Hierarchical Importance-Aware Factorization Machine
 
 FFM
 
@@ -72,4 +74,19 @@ Predictive Model Performance: Offline and Online Evaluations
 
 A Comparative Analysis of Offline and Online Evaluations and Discussion of Research Paper Recommender System Evaluation
 
+Data mining in metric space: an empirical analysis of supervised learning performance criteria
+
+Apples-to-apples in cross-validation studies: pitfalls in classifier performance measurement
+
+The relationship between precision-recall and roc curves
+
+Explicitly representing expected cost: an alternative to roc representation
+
+An empirical comparison of performance measures for classification
+
 ## Online Join for Generating Realtime Train Sample
+Photon: Fault-tolerant and scalable joining of continuous data streams
+
+Data warehousing and analytics infrastructure at facebook
+
+Processing sliding window multi-joins in continuous queries over data streams
