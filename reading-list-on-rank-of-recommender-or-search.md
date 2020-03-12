@@ -25,6 +25,8 @@ FNN
 
 Wide && Deep
 
+DeepCrossing
+
 PNN
 
 DeepFM
