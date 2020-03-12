@@ -30,21 +30,11 @@ Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and rou
 
 分布式机器学习-刘铁岩
 
-Cheng H T, Koc L, Harmsen J, et al. Wide & deep learning for recommender systems[C]//Proceedings of the 1st workshop on deep learning for recommender systems. ACM, 2016: 7-10.
-
-Shan Y, Hoens T R, Jiao J, et al. Deep crossing: Web-scale modeling without manually crafted combinatorial features[C]//Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. ACM, 2016: 255-262.
-
-Guo H, Tang R, Ye Y, et al. DeepFM: a factorization-machine based neural network for CTR prediction[J]. arXiv preprint arXiv:1703.04247, 2017.
-
-He X, Chua T S. Neural factorization machines for sparse predictive analytics[C]//Proceedings of the 40th International ACM SIGIR conference on Research and Development in Information Retrieval. ACM, 2017: 355-364.
-
-Wang R, Fu B, Fu G, et al. Deep & cross network for ad click predictions[C]//Proceedings of the ADKDD'17. ACM, 2017: 12.
-
-Lian J, Zhou X, Zhang F, et al. xDeepFM: Combining explicit and implicit feature interactions for recommender systems[C]//Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. ACM, 2018: 1754-1763.
-
-Zheng G, Zhang F, Zheng Z, et al. DRN: A deep reinforcement learning framework for news recommendation[C]//Proceedings of the 2018 World Wide Web Conference on World Wide Web. International World Wide Web Conferences Steering Committee, 2018: 167-176.
-
 Proximal Algorithms
+
+ADMM
+
+[reading-list-on-rank-of-recommender-or-search](https://github.com/louiss007/ml-workshop/wiki/reading-list-on-rank-of-recommender-or-search)
 
 ## papers of parameter server
 
@@ -86,4 +76,25 @@ Jiang J, Yu L, Jiang J, et al. Angel: a new large-scale machine learning system[
 
 Zhou J, Li X, Zhao P, et al. Kunpeng: Parameter server based distributed learning systems and its applications in alibaba and ant financial[C]//Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. ACM, 2017: 1693-1702.
 
+## Framework of OpenSource
+TopicModel(alex smola)
 
+DistBelief
+
+YahooLDA
+
+PMLS(Petuum)
+
+ps-lite
+
+kunpeng
+
+angel
+
+multi-verso
+
+TensorFlow
+
+Pytorch
+
+Mxnet
