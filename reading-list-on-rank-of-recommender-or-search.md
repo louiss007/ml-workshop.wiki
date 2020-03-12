@@ -41,6 +41,17 @@ xDeepFM
 
 DIEN
 
+### Recall/Match Algorithms
+Content-Based
+
+CF
+* user CF
+* item CF
+
+DSSM
+
+CDSSM
+
 ### Future Reinforcement Learning
 Learning Diverse Rankings with Multi-Armed Bandits
 
