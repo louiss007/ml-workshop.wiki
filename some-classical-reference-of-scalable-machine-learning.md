@@ -76,7 +76,7 @@ Jiang J, Yu L, Jiang J, et al. Angel: a new large-scale machine learning system[
 
 Zhou J, Li X, Zhao P, et al. Kunpeng: Parameter server based distributed learning systems and its applications in alibaba and ant financial[C]//Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. ACM, 2017: 1693-1702.
 
-## Framework of OpenSource
+## Framework of Open Source or Not
 TopicModel(alex smola)
 
 DistBelief
