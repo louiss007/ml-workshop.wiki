@@ -60,9 +60,11 @@ A Contextual-Bandit Approach to Personalized News Article Recommendation
 Adapting Markov Decision Process for Search Result Diversification
 
 ## Online Learning
-SGD
+OGD
+* SGD
+* FTRL
 
-FTRL
+BPR
 
 ## Engineering Tools
 liblinear
