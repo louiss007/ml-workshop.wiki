@@ -2,6 +2,8 @@
 
 [Distributed systems for fun and profit](http://book.mixu.net/distsys/)
 
+分布式原理介绍-刘杰
+
 Ghemawat S, Gobioff H, Leung S T. The Google file system[J]. 2003.
 
 Dean J, Ghemawat S. MapReduce: simplified data processing on large clusters[J]. Communications of the ACM, 2008, 51(1): 107-113.
@@ -24,7 +26,7 @@ Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and rou
 
 并行计算-陈国良
 
-分布式原理介绍-刘杰
+并行算法设计-陈国良
 
 ## papers or books of machine learning
 
