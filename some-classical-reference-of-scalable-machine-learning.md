@@ -1,26 +1,26 @@
 ## papers or books of distributed system
 
-[Distributed systems for fun and profit](http://book.mixu.net/distsys/)
+### 综合
+* [Distributed systems for fun and profit](http://book.mixu.net/distsys/)
+* 分布式原理介绍-刘杰
+* Distributed Systems-Principles and Paradigms
 
-分布式原理介绍-刘杰
-
-Ghemawat S, Gobioff H, Leung S T. The Google file system[J]. 2003.
+### 分布式文件系统 
+* Ghemawat S, Gobioff H, Leung S T. The Google file system[J]. 2003.
 
 Dean J, Ghemawat S. MapReduce: simplified data processing on large clusters[J]. Communications of the ACM, 2008, 51(1): 107-113.
 
 Vavilapalli V K, Murthy A C, Douglas C, et al. Apache hadoop yarn: Yet another resource negotiator[C]//Proceedings of the 4th annual Symposium on Cloud Computing. ACM, 2013: 5.
-
-Karger D, Lehman E, Leighton T, et al. Consistent hashing and random trees: Distributed caching protocols for relieving hot spots on the world wide web[C]//STOC. 1997, 97: 654-663.
-
-Lamport L. Paxos made simple[J]. ACM Sigact News, 2001, 32(4): 18-25.
-
-Byers J, Considine J, Mitzenmacher M. Simple load balancing for distributed hash tables[C]//International Workshop on Peer-to-Peer Systems. Springer, Berlin, Heidelberg, 2003: 80-87.
-
-DeCandia G, Hastorun D, Jampani M, et al. Dynamo: amazon's highly available key-value store[C]//ACM SIGOPS operating systems review. ACM, 2007, 41(6): 205-220.
-
-Stoica I, Morris R, Karger D, et al. Chord: A scalable peer-to-peer lookup service for internet applications[J]. ACM SIGCOMM Computer Communication Review, 2001, 31(4): 149-160.
-
-Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and routing for large-scale peer-to-peer systems[C]//IFIP/ACM International Conference on Distributed Systems Platforms and Open Distributed Processing. Springer, Berlin, Heidelberg, 2001: 329-350.
+### 数据一致性
+* Karger D, Lehman E, Leighton T, et al. Consistent hashing and random trees: Distributed caching protocols for relieving hot spots on the world wide web[C]//STOC. 1997, 97: 654-663.
+* Lamport L. Paxos made simple[J]. ACM Sigact News, 2001, 32(4): 18-25.
+### 负载均衡
+* Byers J, Considine J, Mitzenmacher M. Simple load balancing for distributed hash tables[C]//International Workshop on Peer-to-Peer Systems. Springer, Berlin, Heidelberg, 2003: 80-87.
+### 分布式存储
+* DeCandia G, Hastorun D, Jampani M, et al. Dynamo: amazon's highly available key-value store[C]//ACM SIGOPS operating systems review. ACM, 2007, 41(6): 205-220.
+### 通信
+* Stoica I, Morris R, Karger D, et al. Chord: A scalable peer-to-peer lookup service for internet applications[J]. ACM SIGCOMM Computer Communication Review, 2001, 31(4): 149-160.
+* Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and routing for large-scale peer-to-peer systems[C]//IFIP/ACM International Conference on Distributed Systems Platforms and Open Distributed Processing. Springer, Berlin, Heidelberg, 2001: 329-350.
 
 ## papers or books of parallel computing
 
