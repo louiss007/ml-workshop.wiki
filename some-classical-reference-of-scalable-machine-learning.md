@@ -38,6 +38,19 @@ ADMM
 
 ## papers of parameter server
 
+### parallel topic model
+* Alex Smola
+* Yahoo LDA
+### DistBelief
+
+### petuum[pmls]
+
+### ps-lite
+
+### angel
+
+### kunpeng
+
 Smola A, Narayanamurthy S. An architecture for parallel topic models[J]. Proceedings of the VLDB Endowment, 2010, 3(1-2): 703-710.
 
 Zinkevich M, Weimer M, Li L, et al. Parallelized stochastic gradient descent[C]//Advances in neural information processing systems. 2010: 2595-2603.
@@ -76,6 +89,18 @@ Jiang J, Yu L, Jiang J, et al. Angel: a new large-scale machine learning system[
 
 Zhou J, Li X, Zhao P, et al. Kunpeng: Parameter server based distributed learning systems and its applications in alibaba and ant financial[C]//Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. ACM, 2017: 1693-1702.
 
+## Distributed Optimization Algorithm
+
+## Distributed Computing Models
+BSP
+ASP
+SSP
+## Distributed Communication
+
+## Distributed Storage
+
+## Scheduling
+ 
 ## Framework of Open Source or Not
 TopicModel(alex smola)
 
