@@ -1,4 +1,4 @@
-## papers or books of distributed system
+## distributed system
 
 ### 综合
 * [Distributed systems for fun and profit](http://book.mixu.net/distsys/)
@@ -22,20 +22,19 @@ Vavilapalli V K, Murthy A C, Douglas C, et al. Apache hadoop yarn: Yet another r
 * Stoica I, Morris R, Karger D, et al. Chord: A scalable peer-to-peer lookup service for internet applications[J]. ACM SIGCOMM Computer Communication Review, 2001, 31(4): 149-160.
 * Rowstron A, Druschel P. Pastry: Scalable, decentralized object location, and routing for large-scale peer-to-peer systems[C]//IFIP/ACM International Conference on Distributed Systems Platforms and Open Distributed Processing. Springer, Berlin, Heidelberg, 2001: 329-350.
 
-## papers or books of parallel computing
+## parallel computing
 
 并行计算-陈国良
 
 并行算法设计-陈国良
 
-## papers or books of machine learning
+## machine learning
 
 分布式机器学习-刘铁岩
 
 [reading-list-on-rank-of-recommender-or-search](https://github.com/louiss007/ml-workshop/wiki/reading-list-on-rank-of-recommender-or-search)
 
-## papers of parameter server
-
+## parameter server
 ### parallel topic model
 * Alex Smola
 * Yahoo LDA
