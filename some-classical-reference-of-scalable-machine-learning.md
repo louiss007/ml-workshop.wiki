@@ -26,7 +26,7 @@ Vavilapalli V K, Murthy A C, Douglas C, et al. Apache hadoop yarn: Yet another r
 
 并行计算-陈国良
 
-并行算法设计-陈国良
+并行算法的设计与分析-陈国良
 
 ## machine learning
 
