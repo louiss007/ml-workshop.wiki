@@ -73,6 +73,7 @@ Vavilapalli V K, Murthy A C, Douglas C, et al. Apache hadoop yarn: Yet another r
 2. Zheng S, Meng Q, Wang T, et al. Asynchronous stochastic gradient descent with delay compensation[C]//Proceedings of the 34th International Conference on Machine Learning-Volume 70. JMLR. org, 2017: 4120-4129.
 * Proximal Algorithms
 * ADMM
+* 共轭梯度法
 
 ## Parallel Computing Models
 * shared-memory
