@@ -58,6 +58,11 @@ DSSM
 
 CDSSM
 
+### Further Multi-Task Learning
+MOE model
+MOE layer
+MMOE
+
 ### Future Reinforcement Learning
 Learning Diverse Rankings with Multi-Armed Bandits
 
@@ -70,6 +75,9 @@ Zheng G, Zhang F, Zheng Z, et al. DRN: A deep reinforcement learning framework f
 ## Online Learning
 OGD
 * SGD
+* Truncated Gradient
+* FOBOS
+* RDA
 * FTRL
 
 BPR
