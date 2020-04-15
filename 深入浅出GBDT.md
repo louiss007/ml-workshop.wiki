@@ -1,10 +1,10 @@
 本文主要介绍GBDT相关的相关数学原理及其两种数学推导。另外，介绍一下市面上GBDT一些主流的实现，包括xgboost，lightgbm等
-- [Ensemble Method简介]
--- [bagging]
---boosting
---stacking
--GBDT数学原理
---GBDT第一种推导
+- [Ensemble Method简介](#Ensemble Method简介)
+  * [bagging](#bagging)
+  * [boosting]
+  * [stacking]
+- [GBDT数学原理]
+  * [GBDT第一种推导]
 --GBDT第二种推导
 -GBDT主流实现
 --xgboost
@@ -15,4 +15,5 @@
 --回归分析
 
 ---
-
+## Ensemble Method简介
+### bagging
