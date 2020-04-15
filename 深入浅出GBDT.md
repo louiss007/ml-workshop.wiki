@@ -6,6 +6,8 @@
 - [GBDT数学原理](#GBDT数学原理)
   * [GBDT第一种推导](#GBDT第一种推导)
   * [GBDT第二种推导](#GBDT第二种推导)
+  * [GBDT算法流程一](#GBDT算法流程一)
+  * [GBDT算法流程二](#GBDT算法流程二)
 - [GBDT主流实现](#GBDT主流实现)
   * [xgboost](#xgboost)
   * [lightgbm](#lightgbm)
@@ -22,6 +24,8 @@
 ## GBDT数学原理
 ### GBDT第一种推导
 ### GBDT第二种推导
+### GBDT算法流程一
+### GBDT算法流程二
 ## GBDT主流实现
 ### xgboost
 ### lightgbm
