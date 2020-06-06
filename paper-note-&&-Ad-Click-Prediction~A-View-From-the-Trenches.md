@@ -29,9 +29,9 @@ lt(wt) = -ytlogpt -(1-yt)log(1-pt)
 
 FTRL-Proximal算法之前以一种框架的方式做过一个比较实用的理论分析[24]。这里，我们集中在它的实现上。给定一串梯度$g_t$,OGD按如下方式更新
 $w_[t+1]$ = $w_t$ - $\eta_t$ * $g_t$
-这里，$\eta_t$是一个非递增的学习率，例如，$\eta_t$=1/$\sqrt[t]$。相反，FTRL-Proximal使用如下方式更新
+这里，$\eta_t$是一个非递增的学习率，例如，$\eta_t$=1/$\sqrt{t}$。相反，FTRL-Proximal使用如下方式更新
 wt+1 = argmin(g1:t.w+1/2sigma),
-这里，我们定义deltas为学习率策略，delta1:t=1/itat。表面上，这些更新看起来不同，但是实际上当我们令lambda1=0，它们将得到同样的参数向量序列。然而，使用lambda1>0的FTRL-Proximal，得到了非常好的稀疏性。
+这里，我们定义$\delta_s$为学习率策略，$\delta_{1:t} = 1/$\eta_t$。表面上，这些更新看起来不同，但是实际上当我们令$\lambda_1$=0，它们将得到同样的参数向量序列。然而，使用lambda1>0的FTRL-Proximal，得到了非常好的稀疏性。
 
 一眼瞟去，可能认为FTRL-Proximal更新比梯度下降更难实现，或者需要存储所有历史的系数。然而，事实上，每个系数只需一个数字要存储，因为我们可以将更新方程重新如下
 g1:t
