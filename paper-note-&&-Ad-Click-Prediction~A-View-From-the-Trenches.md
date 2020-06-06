@@ -38,8 +38,8 @@ $$\left (g_{1:t} - \sum_{s=1}^t{\sigma_{s}w_s}\right ) * w + \frac{1}{\eta_t}\Ve
 因此，如果我们存储了$z_{t-1} = g_{1:t-1} - \sum_{s=1}^{t-1}{\sigma_s*w_s}$，在第$t$轮开始，我们可以通过令$z_t = z_{t-1} + g_t + \left (\frac {1}{\eta_t} - \frac {1}{\eta_{t-1}}\right ) * w_t$，并且用如下的一种闭式的方式对$w_{t+1}$的每个坐标基进行求解。
 $$w_{t,i}=
 \begin{cases}
-0 & if \|z_{t,i}\|\leq\lambda_1 \\
--\eta_t\left (z_{t,i} - sgn\left (z_{t,i}\right )\lambda_1\right ) & otherwise.
+0 & \text{if \|z_{t,i}\|\leq\lambda_1}\\
+-\eta_t\left (z_{t,i} - sgn\left (z_{t,i}\right )\lambda_1\right ) & text{otherwise.}
 \end{cases}
 $$
 因此，$FTRL-Proximal$在内存中存储$z$，而$OGD$存储$w$。算法$1$利用此方法，但同时加入了每坐标学习率策略(接下来讨论)和$L2$正则化支持，系数为$\lambda_2$。另外，我们可以直接存储-$\eta_t$*$z_t$而不是存储$z_t$。接下来，当$\lambda_1=0$时，我们将存储精确的正常的梯度下降系数。注意当$\eta_t$取常数$\eta$且$\lambda_1=0$时，可以简单看作与$OGD$相同，因为我们有$w_{t+1}$=-$\eta$*$z_t$=-$\eta*\sum_{s=1}^t{g_s}$，准确地说，通过梯度进行。
