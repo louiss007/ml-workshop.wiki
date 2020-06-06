@@ -36,13 +36,15 @@ $$w_{t+1} = argmin_w(g_{1:t}*w + \frac {1}{2}\sum_{s=1}^t{\sigma_s\Vert{w-w_s}\V
 一眼瞟去，可能认为$FTRL-Proximal$更新比梯度下降更难实现，或者需要存储所有历史的系数。然而，事实上，每个系数只需一个数字要存储，因为我们可以将更新方程重写如下
 $$\left (g_{1:t} - \sum_{s=1}^t{\sigma_{s}w_s}\right ) * w + \frac{1}{\eta_t}\Vert{w}\Vert_2^2 + \lambda_1\Vert{w}\Vert_1 + \left (const\right ).$$
 因此，如果我们存储了$z_{t-1} = g_{1:t-1} - \sum_{s=1}^{t-1}{sigma_s*w_s}$，在第$t$轮开始，我们可以通过令$z_t = z_{t-1} + g_t + (\frac {1}{\eta_t} - \frac {1}{\eta_{t-1}}) * w_t$，并且用如下的一种闭式的方式对$w_{t+1}$的每个坐标基进行求解。
+---
 $$
-w_{t,i}=
+$$w_{t,i}=
 \begin{cases}
 0 & if \|z_{t,i}\| \leq \lambda_1 \\ 
 -\eta_t\left (z_{t,i} - sgn\left (z_{t,i}\right )lambda_1\right ) & otherwise.
 \end{}
 $$
+---
 因此，FTRL-Proximal在内存中存储z，而OGD存储w。算法1利用此方法，但同时加入了每坐标学习率策略(接下来讨论)和L2正则化支持，系数为lambda2。另外，我们可以直接存储-itat.zt而不是存储zt。接下来，当lambda1=0时，我们将存储精确的正常的梯度下降系数。注意当itat取常数ita且lambda1=0时，可以简单看作与OGD相同，因为我们有wt+1=-ita.zt=-ita.sigma(gs)，准确地说，通过梯度进行。
 
 实验结果。早期在我们较小的元形数据版本上做过的实验，McMahan表明了带有L1正则化的FTRL-Proximal在效果上更大的超过RDA和FOBOS，根据数据大小和准确性的折中的对比。这些之前的实验结果概括如表1,2和3所示。
