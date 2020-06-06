@@ -37,7 +37,7 @@ $$w_{t+1} = argmin_w(g_{1:t}*w + \frac {1}{2}\sum_{s=1}^t{\sigma_s\Vert{w-w_s}\V
 $$\left (g_{1:t} - \sum_{s=1}^t{\sigma_{s}w_s}\right ) * w + \frac{1}{\eta_t}\Vert{w}\Vert_2^2 + \lambda_1\Vert{w}\Vert_1 + \left (const\right ).$$
 因此，如果我们存储了$z_{t-1} = g_{1:t-1} - \sum_{s=1}^{t-1}{sigma_s*w_s}$，在第$t$轮开始，我们可以通过令$z_t = z_{t-1} + g_t + (\frac {1}{eta_t} - \frac {1}{eta_{t-1}}) * w_t$，并且用如下的一种闭式的方式对$w_{t+1}$的每个坐标基进行求解。
 $$ w_{t+1,i} = \left\{
-begin{aligned}
+\begin{aligned}
 0 & if \|z_{t,i}\| \leq \lambda_1 \\
 -\eta_t\left (z_{t,i} - sgn\left (z_{t,i}\right )lambda_1\right ) & otherwise. \\
 \end{aligned}
