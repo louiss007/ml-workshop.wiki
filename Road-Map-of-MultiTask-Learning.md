@@ -18,6 +18,6 @@ Sebastian Ruder, 2017 [Transfer Learning - Machine Learning's Next Frontier](htt
 ### MTL for KG
 
 ## 资源类
-[多任务学习相关资料集合-知乎](https://zhuanlan.zhihu.com/p/52480443)
+[多任务学习相关资料集合-知乎](https://zhuanlan.zhihu.com/p/52480443)\
 [多任务学习相关资料集合-github](https://github.com/mbs0221/Multitask-Learning)
 ## 工具类
