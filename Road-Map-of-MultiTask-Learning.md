@@ -1,5 +1,5 @@
 ## 综述类
-Sebastian Ruder, 2017 [Transfer Learning - Machine Learning's Next Frontier](http://ruder.io/transfer-learning/)
+Sebastian Ruder, 2017 [Transfer Learning - Machine Learning's Next Frontier](http://ruder.io/transfer-learning/)\
 Shikun Liu, 2020 [Multi-task Learning and Beyond](https://zhuanlan.zhihu.com/p/138597214)
 
 ## MTL理论分析
