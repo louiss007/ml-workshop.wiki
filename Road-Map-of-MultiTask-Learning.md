@@ -34,4 +34,5 @@ Yu T, Kumar S, Gupta A, et al. Gradient surgery for multi-task learning[J]. arXi
 ## 资源类
 [多任务学习相关资料集合-知乎](https://zhuanlan.zhihu.com/p/52480443)\
 [多任务学习相关资料集合-github](https://github.com/mbs0221/Multitask-Learning)
+## 讲义类
 ## 工具类
