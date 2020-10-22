@@ -10,9 +10,18 @@ Zhang Y, Yang Q. An overview of multi-task learning[J]. National Science Review,
 
 ## MTL面临的挑战
 ### MTL网络设计
-
+Misra I, Shrivastava A, Gupta A, et al. Cross-stitch networks for multi-task learning[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2016: 3994-4003.\
+Gao Y, Ma J, Zhao M, et al. Nddr-cnn: Layerwise feature fusing in multi-task cnns by neural discriminative dimensionality reduction[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2019: 3205-3214.\
+Liu S, Johns E, Davison A J. End-to-end multi-task learning with attention[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition. 2019: 1871-1880.\
+Sun X, Panda R, Feris R. AdaShare: Learning What To Share For Efficient Deep Multi-Task Learning[J]. arXiv preprint arXiv:1911.12423, 2019.\
+Gao Y, Bai H, Jie Z, et al. Mtl-nas: Task-agnostic neural architecture search towards general-purpose multi-task learning[C]//Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2020: 11543-11552.
 ### MTL损失函数设计
-
+Kendall A, Gal Y, Cipolla R. Multi-task learning using uncertainty to weigh losses for scene geometry and semantics[C]//Proceedings of the IEEE conference on computer vision and pattern recognition. 2018: 7482-7491.\
+Chen Z, Badrinarayanan V, Lee C Y, et al. Gradnorm: Gradient normalization for adaptive loss balancing in deep multitask networks[C]//International Conference on Machine Learning. PMLR, 2018: 794-803.
+### 其他思路
+Sener O, Koltun V. Multi-task learning as multi-objective optimization[C]//Advances in Neural Information Processing Systems. 2018: 527-538.\
+Guo M, Haque A, Huang D A, et al. Dynamic task prioritization for multitask learning[C]//Proceedings of the European Conference on Computer Vision (ECCV). 2018: 270-287.\
+Yu T, Kumar S, Gupta A, et al. Gradient surgery for multi-task learning[J]. arXiv preprint arXiv:2001.06782, 2020.
 ## 应用类
 ### MTL for Recommender
 
