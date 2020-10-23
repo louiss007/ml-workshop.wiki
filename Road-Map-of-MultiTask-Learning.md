@@ -38,6 +38,6 @@ Yu T, Kumar S, Gupta A, et al. Gradient surgery for multi-task learning[J]. arXi
 ## 讲义类
 ## 工具类
 ESMM [ESMM](https://github.com/qiaoguan/deep-ctr-prediction)\
-MTL AS Multi-Objectives Optimization[MTL AS Multi-Objectives Optimization](https://github.com/intel-isl/MultiObjectiveOptimization)\
-Multi-Task Learning结合Knowledge Graph[MKR](https://github.com/hwwang55/MKR)
+MTL AS Multi-Objectives Optimization [MTL AS Multi-Objectives Optimization](https://github.com/intel-isl/MultiObjectiveOptimization)\
+Multi-Task Learning结合Knowledge Graph [MKR](https://github.com/hwwang55/MKR)
 
