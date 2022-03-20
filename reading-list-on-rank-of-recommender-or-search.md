@@ -58,6 +58,8 @@ DSSM
 
 CDSSM
 
+TDM
+
 ### Further Multi-Task Learning
 * MOE model
 * MOE layer
