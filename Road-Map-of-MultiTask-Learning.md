@@ -24,7 +24,9 @@ Guo M, Haque A, Huang D A, et al. Dynamic task prioritization for multitask lear
 Yu T, Kumar S, Gupta A, et al. Gradient surgery for multi-task learning[J]. arXiv preprint arXiv:2001.06782, 2020.
 ## 应用类
 ### MTL for Recommender
-
+Ma J, Zhao Z, Yi X, et al. Modeling task relationships in multi-task learning with multi-gate mixture-of-experts[C]//Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. 2018: 1930-1939.\
+Recommending What Video to Watch Next: A Multitask Ranking System 2019\
+Multitask Mixture of Sequential Experts for User Activity Streams 2020
 ### MTL for NLP
 
 ### MTL for CV
