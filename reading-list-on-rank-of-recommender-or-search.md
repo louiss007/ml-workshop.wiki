@@ -63,6 +63,8 @@ CDSSM
 * MOE layer
 * MMOE
 * ESSM
+* MMOE+position bias
+* MOSE
 
 ### Future Reinforcement Learning
 Learning Diverse Rankings with Multi-Armed Bandits
