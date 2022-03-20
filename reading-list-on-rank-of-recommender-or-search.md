@@ -59,9 +59,10 @@ DSSM
 CDSSM
 
 ### Further Multi-Task Learning
-MOE model
-MOE layer
-MMOE
+* MOE model
+* MOE layer
+* MMOE
+* ESSM
 
 ### Future Reinforcement Learning
 Learning Diverse Rankings with Multi-Armed Bandits
@@ -73,27 +74,24 @@ Adapting Markov Decision Process for Search Result Diversification
 Zheng G, Zhang F, Zheng Z, et al. DRN: A deep reinforcement learning framework for news recommendation[C]//Proceedings of the 2018 World Wide Web Conference on World Wide Web. International World Wide Web Conferences Steering Committee, 2018: 167-176.
 
 ## Online Learning
-OGD
+### OGD
 * SGD
 * Truncated Gradient
 * FOBOS
 * RDA
 * FTRL
 
-BPR
+### BPR
 
 ## Engineering Tools
-liblinear
-
-OWL-QN
-
-xgboost
-
-lightgbm
-
-libfm
-
-libffm
+### Rank
+* liblinear
+* OWL-QN
+* xgboost
+* lightgbm
+* libfm
+* libffm
+### Recall/Match
 
 ## Experiment Platform
 Online Experimentation at Microsoft
