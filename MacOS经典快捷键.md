@@ -10,6 +10,9 @@ Command+M将当前程序窗口最小化，由于利用Command+Tab无法将Comman
 ### 拷贝路径拷贝
 鼠标选择目标文件，Option+Command+C即可；
 
-## 单行选中&&多行选中
+## 行选中
+### 单行选中
+Command + Shift + ->/<-，从左自右，选中一行/从右往左，选中一行；
+### 多行选中
 Command + Shift + ->/<-，从左自右，选中一行/从右往左，选中一行；\
 松开Commnd，按住Shift，利用上下键，选中多行；
